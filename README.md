@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0217-contains-duplicate](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0217-contains-duplicate/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0217-contains-duplicate/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -63,4 +65,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 <!---LeetCode Topics End-->
