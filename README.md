@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0217-contains-duplicate](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0217-contains-duplicate/) | Easy |
+| [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -45,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0217-contains-duplicate/) | Easy |
+| [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,4 +59,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 <!---LeetCode Topics End-->
