@@ -18,10 +18,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0242-valid-anagram/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0020-valid-parentheses/) | Easy |
+| [0242-valid-anagram](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0242-valid-anagram/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0242-valid-anagram/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
