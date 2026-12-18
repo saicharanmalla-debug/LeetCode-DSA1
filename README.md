@@ -72,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [2769-find-the-maximum-achievable-number](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/saicharanmalla-debug/LeetCode-DSA1/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
